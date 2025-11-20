@@ -1,0 +1,41 @@
+.hero__v6 {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero__v6 .bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* fills the full background */
+  z-index: -1;         /* keeps video behind content */
+  opacity: 0.85;       /* optional dim effect */
+}
+
+.hero__v6 .container {
+  position: relative;
+  z-index: 2;          /* content stays above video */
+}
+
+
+.hero-description{
+    font-size: 28px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+
+.service-card {
+  background: #fff;
+  border: 1px solid #f1f1f1;
+  transition: 0.3s ease;
+  min-height: 320px;
+}
+
+
+.service-card .icon i {
+  color: #CF1C66; /* Zinivd green accent */
+}
